@@ -1,5 +1,5 @@
 // Brooke F - 05-16-2026
-// This app prints "Hello, world!" and the numbers 0 to 9
+// This app prints "Hello, World!" and the numbers 0 to 9
 
 console.log("Hello world!");
 
